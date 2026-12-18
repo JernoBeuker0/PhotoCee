@@ -1,6 +1,6 @@
 # PhotoCee
 
-Hello welcome to the PhotoCee github!
+Hello welcome to my PhotoCee github!
 
 The initial reason for this github is to share the code for running the script to change names of people in the introweek photobooth.
 
@@ -8,7 +8,7 @@ The initial reason for this github is to share the code for running the script t
 ### Setting up the environment
 To run the code, install the dependencies in a venv:
 ```bash
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 
 ### Choose funcionality
